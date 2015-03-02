@@ -1,3 +1,3 @@
-Welcome to the cs3240-s15-team20 wiki!
+# Welcome to the cs3240-s15-team20 wiki!
 
-This is a Connor's Page
+### This is Connor's Page
